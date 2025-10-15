@@ -1,0 +1,5 @@
+s = input("Введіть рядок слів через пробіл: ")
+words = s.split()
+longest_word = max(words, key=len)
+print("Кількість слів:", len(words))
+print("Найдовше слово:", longest_word)
